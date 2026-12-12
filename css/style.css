@@ -408,3 +408,33 @@ form .btn {
     font-size: 16px;
     line-height: 1.7;
 }
+.titulli-kategorive {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 800;
+    color: #713b20;
+    margin: 0 auto 45px;
+    letter-spacing: -1px;
+    position: relative;
+    padding-top: 15px;
+}
+
+.titulli-kategorive::before {
+    content: "INSPIRIM PËR ÇDO VAKT";
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: #ed7b16;
+    margin-bottom: 12px;
+}
+
+.titulli-kategorive::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 4px;
+    background: linear-gradient(to right, #ed7b16, #f5bd75);
+    border-radius: 10px;
+    margin: 17px auto 0;
+}
