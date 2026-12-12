@@ -346,3 +346,65 @@ form .btn {
         font-size: 21px;
     }
 }
+
+/* KESHILLA PER GATIM */
+
+.keshilla {
+    padding: 60px 8%;
+    background-color: #fff1df;
+    text-align: center;
+}
+
+.keshilla h2 {
+    font-size: 30px;
+    color: #713b20;
+    margin-bottom: 35px;
+    position: relative;
+}
+
+.keshilla h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background-color: #ed7b16;
+    margin: 12px auto 0;
+    border-radius: 10px;
+}
+
+.keshilla-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.keshille {
+    background-color: #fffaf3;
+    padding: 30px 25px;
+    flex: 1;
+    min-width: 220px;
+    max-width: 320px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(72, 40, 25, 0.10);
+    border-bottom: 4px solid #ed7b16;
+    transition: 0.3s ease;
+}
+
+.keshille:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(72, 40, 25, 0.16);
+}
+
+.keshille h3 {
+    color: #a6531b;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.keshille p {
+    color: #684a39;
+    font-size: 16px;
+    line-height: 1.7;
+}
