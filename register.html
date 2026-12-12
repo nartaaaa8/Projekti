@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Receta Gatimi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>🍳 Receta Gatimi</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Ballina</a></li>
+                <li><a href="recetat.html">Recetat</a></li>
+                <li><a href="kategorite.html">Kategoritë</a></li>
+                <li><a href="rrethnesh.html">Rreth Nesh</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html" class="active">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="kategorite">
+
+            <div class="kategori register-form">
+
+                <h2>Krijo llogarinë tënde!</h2>
+                <p>Regjistrohu dhe zbulo receta të reja.</p>
+
+                <form id="registerForm">
+
+                    <label for="emri">Emri:</label>
+                    <input type="text" id="emri" name="emri" placeholder="Shkruaj emrin" required>
+
+                    <label for="mbiemri">Mbiemri:</label>
+                    <input type="text" id="mbiemri" name="mbiemri" placeholder="Shkruaj mbiemrin" required>
+
+                    <label for="regEmail">Email adresa:</label>
+                    <input type="email" id="regEmail" name="email" placeholder="Shkruaj email adresën" required>
+
+                    <label for="regPassword">Fjalëkalimi:</label>
+                    <input type="password" id="regPassword" name="password" placeholder="Krijo fjalëkalimin" required>
+
+                    <button type="button" class="btn" onclick="shfaqFjalekalimin('regPassword')">
+                        Shfaq/Fsheh fjalëkalimin
+                    </button>
+
+                    <label for="gjinia">Gjinia:</label>
+                    <select id="gjinia" name="gjinia" required>
+                        <option value="">Zgjedh gjininë</option>
+                        <option value="femer">Femër</option>
+                        <option value="mashkull">Mashkull</option>
+                        <option value="tjeter">Tjetër</option>
+                    </select>
+
+                    <p>Sa shpesh gatuan?</p>
+
+                    <div class="radio-option">
+                        <input type="radio" id="shpesh" name="gatimi" value="shpesh">
+                        <label for="shpesh">Çdo ditë</label>
+                    </div>
+
+                    <div class="radio-option">
+                        <input type="radio" id="ndonjehere" name="gatimi" value="ndonjehere">
+                        <label for="ndonjehere">Ndonjëherë</label>
+                    </div>
+
+                    <div class="radio-option">
+                        <input type="radio" id="rralle" name="gatimi" value="rralle">
+                        <label for="rralle">Rrallë</label>
+                    </div>
+
+                    <div class="form-checkbox">
+                        <input type="checkbox" id="kushtet" required>
+                        <label for="kushtet">
+                            Pajtohem me kushtet e përdorimit.
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn">Regjistrohu</button>
+
+                </form>
+
+                <p>Ke llogari?
+                    <a href="login.html">Kyçu këtu</a>
+                </p>
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Receta Gatimi | Të gjitha të drejtat e rezervuara.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
