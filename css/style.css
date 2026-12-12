@@ -347,7 +347,7 @@ form .btn {
     }
 }
 
-/* KESHILLA PER GATIM */
+
 
 .keshilla {
     padding: 60px 8%;
@@ -408,33 +408,129 @@ form .btn {
     font-size: 16px;
     line-height: 1.7;
 }
-.titulli-kategorive {
+
+.kategorite {
+    padding: 65px 6%;
+    background: linear-gradient(180deg, #fff8ee 0%, #fff1df 100%);
     text-align: center;
-    font-size: 34px;
-    font-weight: 800;
-    color: #713b20;
-    margin: 0 auto 45px;
-    letter-spacing: -1px;
-    position: relative;
-    padding-top: 15px;
+    min-height: 500px;
 }
 
-.titulli-kategorive::before {
-    content: "INSPIRIM PËR ÇDO VAKT";
+.kategorite h2 {
+    color: #713b20;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    letter-spacing: -1px;
+}
+
+.kategorite h2::before {
+    content: "GATUAJ DIÇKA TË VEÇANTË";
     display: block;
+    color: #e98222;
     font-size: 12px;
-    font-weight: 700;
     letter-spacing: 4px;
-    color: #ed7b16;
     margin-bottom: 12px;
 }
 
-.titulli-kategorive::after {
+.kategorite h2::after {
     content: "";
     display: block;
-    width: 90px;
+    width: 75px;
     height: 4px;
-    background: linear-gradient(to right, #ed7b16, #f5bd75);
+    background-color: #ed7b16;
     border-radius: 10px;
     margin: 17px auto 0;
+}
+
+.kategorite>p {
+    color: #80634e;
+    font-size: 17px;
+    margin: 18px 0 45px;
+}
+
+.kategori-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.kategori {
+    background: #fffdf9;
+    padding: 35px 25px;
+    min-height: 210px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(87, 52, 29, 0.09);
+    border: 1px solid #f3e4d2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.kategori:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 12px 28px rgba(87, 52, 29, 0.15);
+    border-color: #edb477;
+}
+
+.kategori h3 {
+    color: #a6531b;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.kategori p {
+    color: #684a39;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.kategorite .kategori .btn {
+    display: inline-block;
+    background: #ed7b16;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.kategorite .kategori .btn:hover {
+    background: #713b20;
+    transform: scale(1.05);
+}
+
+
+
+@media (max-width: 900px) {
+    .kategori-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+
+@media (max-width: 550px) {
+    .kategorite {
+        padding: 45px 6%;
+    }
+
+    .kategorite h2 {
+        font-size: 27px;
+    }
+
+    .kategori-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .kategori {
+        min-height: 190px;
+    }
 }
