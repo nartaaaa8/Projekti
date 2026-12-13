@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Përgatitja e Recetës - Receta Gatimi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>🍳 Receta Gatimi</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Ballina</a></li>
+                <li><a href="recetat.html">Recetat</a></li>
+                <li><a href="embelsira.html">Ëmbëlsira</a></li>
+                <li><a href="kategorite.html">Kategoritë</a></li>
+                <li><a href="rrethnesh.html">Rreth Nesh</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="receta-detaje"
+            style="max-width: 800px; margin: 30px auto; padding: 24px; background: #fffdf9; border-radius: 12px;">
+            <a href="javascript:history.back()" class="kthehu-link">← Kthehu mbrapa</a>
+
+            <h2 id="titulli-recetes">Duke ngarkuar...</h2>
+            <img id="foto-recetes" src="" alt=""
+                style="max-width: 100%; width: 380px; border-radius: 10px; display: none; margin: 16px 0;">
+
+            <div id="permbajtja-recetes" style="display: none;">
+                <h3>Përbërësit</h3>
+                <ul id="lista-perberesve"></ul>
+
+                <h3>Mënyra e përgatitjes (si bëhet)</h3>
+                <ol id="menyra-pergatitjes"></ol>
+            </div>
+
+            <p id="mesazh-gabimi" style="display: none;">
+                Kjo recetë nuk u gjet. Kthehu te <a href="recetat.html">Recetat</a> ose te <a
+                    href="embelsira.html">Ëmbëlsirat</a>.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Receta Gatimi | Të gjitha të drejtat e rezervuara.</p>
+        <p>Gatuaj me dashuri, shijo çdo kafshatë! ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const parametrat = new URLSearchParams(window.location.search);
+            const id = parametrat.get("id");
+
+            const titulliEl = document.getElementById("titulli-recetes");
+            const fotoEl = document.getElementById("foto-recetes");
+            const permbajtjaEl = document.getElementById("permbajtja-recetes");
+            const listaPerberesveEl = document.getElementById("lista-perberesve");
+            const menyraPergatitjesEl = document.getElementById("menyra-pergatitjes");
+            const gabimiEl = document.getElementById("mesazh-gabimi");
+
+            if (typeof recetat === "undefined" || !id || !recetat[id]) {
+                titulliEl.textContent = "Receta nuk u gjet";
+                gabimiEl.style.display = "block";
+                return;
+            }
+
+            const receta = recetat[id];
+            document.title = receta.titulli + " - Receta Gatimi";
+            titulliEl.textContent = receta.titulli;
+
+            if (receta.foto) {
+                fotoEl.src = receta.foto;
+                fotoEl.alt = receta.titulli;
+                fotoEl.style.display = "block";
+            }
+
+            listaPerberesveEl.innerHTML = "";
+            receta.perberesit.forEach(function (item) {
+                const li = document.createElement("li");
+                li.textContent = item;
+                listaPerberesveEl.appendChild(li);
+            });
+
+            menyraPergatitjesEl.innerHTML = "";
+            receta.hapat.forEach(function (hap) {
+                const li = document.createElement("li");
+                li.textContent = hap;
+                menyraPergatitjesEl.appendChild(li);
+            });
+
+            permbajtjaEl.style.display = "block";
+        });
+    </script>
+</body>
+
+</html>

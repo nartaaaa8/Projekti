@@ -45,7 +45,7 @@ let registerForm = document.getElementById("registerForm");
 
 if (registerForm) {
 
-    registerForm.addEventListener("submit", function(event) {
+    registerForm.addEventListener("submit", function (event) {
 
         event.preventDefault();
 
@@ -64,7 +64,7 @@ let loginForm = document.getElementById("loginForm");
 
 if (loginForm) {
 
-    loginForm.addEventListener("submit", function(event) {
+    loginForm.addEventListener("submit", function (event) {
 
         event.preventDefault();
 
@@ -75,3 +75,254 @@ if (loginForm) {
     });
 
 }
+const recetat = {
+    "tiramisu": {
+        titulli: "Tiramisu klasike",
+        foto: "img/tiramisu.jpg",
+        perberesit: [
+            "250g djathë mascarpone",
+            "200ml krem i ftohtë për ëmbëlsira",
+            "200g biskota savoiardi",
+            "1 filxhan kafe ekspres e ftohur",
+            "3 lugë sheqer pluhur dhe kakao pluhur"
+        ],
+        hapat: [
+            "Rrah kremin e ftohtë me sheqerin pluhur derisa të bëhet i butë dhe përzieje me mascarpone.",
+            "Zhyt shpejt biskotat në kafe dhe radhit një shtresë në enë.",
+            "Shto shtresën e kremit, përsërite edhe një herë, spërkate me kakao dhe mbaje në frigorifer të paktën 2 orë."
+        ]
+    },
+
+    "trilece-karamel": {
+        titulli: "Trileçe me karamel",
+        foto: "img/trileqe.jpg",
+        perberesit: [
+            "4 vezë, 140g sheqer, 150g miell, 1 pako pluhur pjekës",
+            "400ml qumësht + 200ml krem ëmbëlsire",
+            "120g sheqer + 2 lugë gjalpë + 100ml krem për karamelin"
+        ],
+        hapat: [
+            "Rrah vezët me sheqerin, shto miellin dhe pluhurin pjekës, dhe piqe në 175°C për rreth 25–30 minuta.",
+            "Përziej qumështin me kremin dhe hidhe mbi pandispanjën e ftohur pak.",
+            "Përgatit salcën e karamelit në zjarr të ulët, hidhe sipër dhe lëre të ftohet në frigorifer para servimit."
+        ]
+    },
+
+    "role-kanelle-xhenxhefil": {
+        titulli: "Role me kanellë dhe biskota xhenxhefili",
+        foto: "img/gingerbread-cinnamon-rolls.webp",
+        perberesit: [
+            "350g miell, 150ml qumësht të vakët, 1 lugë çaji maja e thatë, 1 vezë, 40g gjalpë",
+            "3 lugë sheqer kaf + 1.5 lugë kanellë",
+            "120g djathë kremoz ose krem ëmbëlsire + 3 lugë sheqer pluhur për glazure",
+            "Biskota të vogla xhenxhefili për dekorim"
+        ],
+        hapat: [
+            "Përziej brumin, lëre të vijë rreth 45 minuta, pastaj hape në formë drejtkëndëshi dhe lyeje me gjalpë.",
+            "Spërkate me sheqerin kaf dhe kanellën, mbështille në rrotull dhe prite në role.",
+            "Piq në 180°C për 20–25 minuta, lyeji me glazure kremoze dhe vendos biskotat e xhenxhefilit sipër."
+        ]
+    },
+
+    "mousse-cokollate-manaferra-festeke": {
+        titulli: "Mousse çokollate me manaferra dhe fëstëkë",
+        foto: "img/pudding.png",
+        perberesit: [
+            "150g çokollatë e zezë",
+            "200ml krem i ftohtë për ëmbëlsira",
+            "1 lugë gjelle sheqer pluhur",
+            "Mjedra dhe boronica të freskëta",
+            "30g fëstëkë të copëtuar"
+        ],
+        hapat: [
+            "Shkri çokollatën dhe lëre të vijë pak në temperaturë dhome.",
+            "Rrah kremin me sheqerin pluhur derisa të trashët, pastaj përzieje butësisht me çokollatën.",
+            "Hidh kremin në gota, mbaje në frigorifer për 30 minuta dhe zbukuroje me mjedra, boronica dhe fëstëkë."
+        ]
+    },
+
+    "torte-cokollate-kafe": {
+        titulli: "Tortë me çokollatë dhe kafe",
+        foto: "img/keku.jpg",
+        perberesit: [
+            "3 vezë",
+            "150g sheqer",
+            "150g miell + 1 pako pluhur pjekës",
+            "40g kakao e hidhur",
+            "1 filxhan i vogël kafe ekspres e ftohur dhe 100ml vaj"
+        ],
+        hapat: [
+            "Rrah vezët me sheqerin derisa të bëhen shkumë, pastaj shto vajin dhe kafen e ftohur.",
+            "Përzieji miellin, kakaon dhe pluhurin pjekës, shto te brumi dhe hidhe në kallap të lyer.",
+            "Piq në 180°C për rreth 30–35 minuta dhe lëre të ftohet para prerjes."
+        ]
+    },
+
+    "palacinka-karamel-lajthi": {
+        titulli: "Palaçinka me karamel dhe lajthi",
+        foto: "img/classic_crepes_1.jpg",
+        perberesit: [
+            "2 vezë, 250ml qumësht, 150g miell, 1 lugë sheqer, pak kripë",
+            "4 lugë salcë karameli",
+            "50g lajthi të pjekura dhe të copëtuara"
+        ],
+        hapat: [
+            "Përgatit brumin e palaçinkave dhe piqi në tigan të ngrohur me pak gjalpë/vaj.",
+            "Lyej secilën palaçinkë me salcë karameli dhe spërkat me lajthi të grira.",
+            "Palosi në formë trekëndëshi ose rrotulle dhe shërbeji menjëherë."
+        ]
+    },
+
+    "byrek-molle-karamel": {
+        titulli: "Byrek me mollë, kanellë dhe karamel",
+        foto: "img/Applepie.jpg",
+        perberesit: [
+            "4–5 mollë të grira",
+            "1 pako petë të hollë",
+            "3 lugë sheqer + 2 lugë sheqer për karamel të lehtë",
+            "1 lugë çaji kanellë dhe 50g gjalpë"
+        ],
+        hapat: [
+            "Zbut mollët në tigan me kanellë dhe pak sheqer derisa të lëshojnë lëng dhe të zbuten.",
+            "Vendos petët me gjalpë të shkrirë, shto mbushjen me mollë dhe mbështilli.",
+            "Piq në 180°C për rreth 35–40 minuta derisa të marrin ngjyrë të artë."
+        ]
+    },
+
+    "kupe-vanilje-manaferra": {
+        titulli: "Kupë me krem vanilje dhe manaferra",
+        foto: "img/pudding.jpg",
+        perberesit: [
+            "250ml krem ëmbëlsire ose mascarpone",
+            "3 lugë sheqer pluhur dhe pak ekstrakt vaniljeje",
+            "120g biskota të thërrmuara",
+            "150g manaferra të freskëta"
+        ],
+        hapat: [
+            "Rrah kremin me sheqerin pluhur dhe vaniljen derisa të trashët.",
+            "Në gota ose kupa vendos me radhë thërrime biskotash, krem vaniljeje dhe manaferra.",
+            "Lëre në frigorifer për 15 minuta dhe shërbeje të ftohtë."
+        ]
+    },
+
+    "makarona": {
+        titulli: "Makarona me salcë",
+        foto: "img/pasta.jpg",
+        perberesit: [
+            "300g makarona",
+            "250ml salcë domatesh",
+            "2 lugë vaj ulliri, 1 thelpi hudhër, kripë, piper dhe borzilok",
+            "Djathë i grirë sipër sipas dëshirës"
+        ],
+        hapat: [
+            "Ziej makaronat në ujë të valuar me kripë sipas udhëzimit në pako dhe kulloji.",
+            "Ngroh vajin e ullirit me hudhrën, shto salcën e domates dhe erëzat dhe lëre të ziejë lehtë për 8–10 minuta.",
+            "Përziej makaronat me salcën, shto djathin sipër dhe shërbeji të ngrohta."
+        ]
+    },
+
+    "lazanje": {
+        titulli: "Lazanjë me mish",
+        foto: "img/Lazanje.jpg",
+        perberesit: [
+            "250g petë lazanjeje",
+            "350g mish të grirë",
+            "300ml salcë domatesh + 250ml salcë beshamel ose krem gatimi",
+            "150g djathë mozzarella ose kaçkavall i grirë"
+        ],
+        hapat: [
+            "Fërgo mishin e grirë me pak vaj dhe erëza, pastaj shto salcën e domates dhe lëre të trashët pak.",
+            "Në tavë vendos me radhë salcë, petë lazanjeje, mish, beshamel dhe djathë.",
+            "Piq në 180°C për rreth 30–35 minuta derisa sipërfaqja të marrë ngjyrë të artë."
+        ]
+    },
+
+    "supe": {
+        titulli: "Supë me perime",
+        foto: "img/supe.jpg",
+        perberesit: [
+            "2 karota, 1 patate, 1 kungull i njomë, 1 qepë e vogël",
+            "1 litër ujë ose lëng perimesh",
+            "2 lugë vaj ulliri, kripë, piper dhe pak majdanoz"
+        ],
+        hapat: [
+            "Pastro dhe prit perimet në kubikë të vegjël.",
+            "Kaurdis lehtë qepën dhe perimet në vaj ulliri, pastaj shto ujin ose lëngun e perimeve.",
+            "Ziej rreth 20 minuta derisa perimet të zbuten, rregullo shijen me kripë e piper dhe shërbeje të ngrohtë."
+        ]
+    },
+
+    "pica": {
+        titulli: "Pica shtëpie",
+        foto: "img/Pica.jpg",
+        perberesit: [
+            "350g miell, 200ml ujë të vakët, 1 lugë çaji maja, 2 lugë vaj ulliri, pak kripë",
+            "150ml salcë domatesh, 150g djathë mozzarella, rigon",
+            "Mbushje sipas dëshirës (ullinj, kërpudha, perime ose proshutë)"
+        ],
+        hapat: [
+            "Përgatit brumin, lëre të vijë rreth 40–60 minuta dhe hape në formë rrethore në tavë.",
+            "Lyeje me salcë domatesh dhe rigon, shto djathin dhe mbushjen e zgjedhur.",
+            "Piq në 220°C për 15–20 minuta derisa brumi të piqet dhe djathi të shkrijë."
+        ]
+    },
+
+    "tave-me-perime": {
+        titulli: "Tavë me perime",
+        foto: "img/tave me perime.jpg",
+        perberesit: [
+            "Patate, speca, kunguj të njomë, karota ose brokoli",
+            "3 lugë vaj ulliri, kripë, piper, rigon ose hudhër pluhur"
+        ],
+        hapat: [
+            "Prit perimet në copa të barabarta dhe vendosi në një tavë.",
+            "Spërkati me vaj ulliri dhe erëza dhe përzieji mirë që të mbulohen të gjitha.",
+            "Piq në 190°C për 30–35 minuta derisa të zbuten dhe të marrin ngjyrë."
+        ]
+    },
+
+    "peshk": {
+        titulli: "Peshk i pjekur",
+        foto: "img/peshk.jpg",
+        perberesit: [
+            "2–3 fileto ose copa peshku",
+            "2 lugë vaj ulliri, lëng limoni, 1–2 thelpinj hudhër të grirë",
+            "Kripë, piper dhe majdanoz ose kopër"
+        ],
+        hapat: [
+            "Përziej vajin e ullirit me lëngun e limonit, hudhrën dhe erëzat.",
+            "Lyej peshkun me këtë marinadë dhe vendose në tavë me letër pjekjeje.",
+            "Piq në 190°C për 18–25 minuta (varësisht trashësisë) dhe shërbeje me fetë limoni."
+        ]
+    },
+
+    "pite": {
+        titulli: "Pite tradicionale",
+        foto: "img/pite.jpg",
+        perberesit: [
+            "1 pako petë piteje",
+            "Mbushje sipas dëshirës (djathë me kos/vezë, spinaq ose kungull/patate)",
+            "4–5 lugë vaj ose gjalpë i shkrirë"
+        ],
+        hapat: [
+            "Përgatit mbushjen e zgjedhur në një enë.",
+            "Spërkat petët me vaj/gjalpë, vendos mbushjen dhe mbështilli në formë rrotulle ose spiraleje në tavë.",
+            "Piq në 180°C për rreth 35–40 minuta derisa të skuqet bukur."
+        ]
+    },
+
+    "sushi": {
+        titulli: "Sushi i bërë në shtëpi",
+        foto: "img/sushi.jpg",
+        perberesit: [
+            "200g oriz për sushi, 2 lugë uthull orizi, pak sheqer dhe kripë",
+            "Fletë nori (algash)",
+            "Kastravec, avokado, karotë ose mbushje tjetër sipas dëshirës"
+        ],
+        hapat: [
+            "Ziej orizin, përzieje me uthullën e orizit dhe lëre të ftohet pak.",
+            "Shtro orizin mbi fletën nori, vendos mbushjen e prerë hollë dhe mbështille në rrotull.",
+            "Prite rrotullën me thikë të mprehtë në copa të barabarta dhe shërbeje."
+        ]
+    }
+};
