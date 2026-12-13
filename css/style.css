@@ -534,3 +534,56 @@ form .btn {
         min-height: 190px;
     }
 }
+
+.grid-recetash {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.kartela-ushqimit {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.kartela-ushqimit img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.header-dreka {
+    background-color: #fff8f0;
+    /* përshtatet me tonin e ngrohtë të faqes */
+    padding: 24px 40px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.kthehu-link {
+    display: inline-block;
+    width: fit-content;
+    text-decoration: none;
+    color: #e67e22;
+    font-weight: 600;
+    font-size: 15px;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.kthehu-link:hover {
+    color: #cf6d17;
+    transform: translateX(-4px);
+}
+
+.header-dreka h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #222;
+}
