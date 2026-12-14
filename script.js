@@ -324,5 +324,125 @@ const recetat = {
             "Shtro orizin mbi fletën nori, vendos mbushjen e prerë hollë dhe mbështille në rrotull.",
             "Prite rrotullën me thikë të mprehtë në copa të barabarta dhe shërbeje."
         ]
-    }
+    },
+    "pancakes": {
+    titulli: "Pancakes",
+    foto: "img/pancakes.jpg",
+    perberesit: [
+      "1 vezë",
+      "150ml qumësht",
+      "120g miell + 1 lugë çaji pluhur pjekës",
+      "1 lugë gjelle sheqer, pak kripë dhe 1 lugë vaj ose gjalpë të shkrirë"
+    ],
+    hapat: [
+      "Rrah vezën me sheqerin dhe shto qumështin dhe vajin/gjalpin e shkrirë.",
+      "Shto miellin, pluhurin pjekës dhe kripën dhe përziej derisa të formohet brumë i lëmuar.",
+      "Piq lugë nga brumi në tigan të ngrohur me pak yndyrë për 1–2 minuta nga secila anë dhe shërbeji me mjaltë, fruta ose shurup."
+    ]
+  },
+
+  "omlete-me-perime": {
+    titulli: "Omletë me perime",
+    foto: "img/omlet.jpg",
+    perberesit: [
+      "2–3 vezë",
+      "Spec të kuq, domate të vogël, pak qepë të njomë ose spinaq",
+      "1 lugë vaj ulliri ose gjalpë, kripë dhe piper të zi"
+    ],
+    hapat: [
+      "Prit perimet në copa të vogla dhe kaurdisi lehtë në tigan me vaj ose gjalpë për 2–3 minuta.",
+      "Rrah vezët me pak kripë dhe piper dhe hidhi mbi perimet në tigan.",
+      "Mbuloje me kapak ose lëre në zjarr të ulët derisa të mpikset plotësisht dhe shërbeje të ngrohtë."
+    ]
+  },
+
+  "tost-me-avokado": {
+    titulli: "Tost me avokado",
+    foto: "img/tost.jpg",
+    perberesit: [
+      "2 feta bukë tosti ose bukë integrale",
+      "1 avokado e pjekur",
+      "Pak lëng limoni, kripë, piper dhe 1 vezë (opsionale)"
+    ],
+    hapat: [
+      "Thek bukën në toster ose tigan derisa të marrë ngjyrë të artë.",
+      "Shtyp avokadon me pirun dhe përzieje me pak lëng limoni, kripë dhe piper.",
+      "Lyej fetat e bukës me avokadon (dhe shto vezë sipër nëse do) dhe shërbeje menjëherë."
+    ]
+  },
+
+  "kroasan": {
+    titulli: "Kroasan",
+    foto: "img/kroasan.jpg",
+    perberesit: [
+      "Brumë i gatshëm për kroasan ose brumë sfoliat",
+      "1 e verdhë veze + 1 lugë qumësht për lyerje",
+      "Mbushje sipas dëshirës (çokollatë, reçel ose djathë)"
+    ],
+    hapat: [
+      "Prit brumin në trekëndësha, vendos pak mbushje në bazë nëse do dhe mbështilli nga baza drejt majës.",
+      "Vendosi në tavë me letër pjekjeje, lyeji sipër me përzierjen e vezës me qumësht dhe lëri të pushojnë pak.",
+      "Piq në 190°C për rreth 15–20 minuta derisa të fryhen dhe të marrin ngjyrë të artë."
+    ]
+  },
+
+  "sanduic": {
+    titulli: "Sanduiç",
+    foto: "img/sandwich.jpg",
+    perberesit: [
+      "2 feta bukë (tosti, ciabatta ose bukë shtëpie)",
+      "Feta djathi, domate, kastravec, gjethe sallate jeshile",
+      "Pak gjalpë, djathë kremoz ose salcë sipas dëshirës"
+    ],
+    hapat: [
+      "Lyej fetat e bukës me pak gjalpë, djathë kremoz ose salcën tënde të preferuar.",
+      "Radhit djathin dhe perimet e freskëta të prera hollë mes dy fetave të bukës.",
+      "Mbylle sanduiçin, prite në mes nëse do dhe shërbeje menjëherë."
+    ]
+  },
+
+  "smoothie": {
+    titulli: "Smoothie",
+    foto: "img/smoothie.jpg",
+    perberesit: [
+      "1 banane ose 150g manaferra/luleshtrydhe",
+      "150ml qumësht, jogurt ose pije bimore",
+      "1 lugë çaji mjaltë ose pak tërshërë (opsionale)"
+    ],
+    hapat: [
+      "Vendos frutat e pastruara, qumështin ose jogurtin dhe mjaltin në blender.",
+      "Përzieji në shpejtësi të lartë për rreth 30–45 sekonda derisa të bëhet kremoz.",
+      "Hidhe në gotë dhe shërbeje të ftohtë menjëherë."
+    ]
+  },
+
+  "muffins": {
+    titulli: "Muffins",
+    foto: "img/muffins.jpg",
+    perberesit: [
+      "1 vezë, 100g sheqer, 80ml vaj ose gjalpë të shkrirë, 120ml qumësht",
+      "180g miell + 1 lugë çaji pluhur pjekës",
+      "Copa çokollate, boronica ose pak vanilje"
+    ],
+    hapat: [
+      "Përziej vezën me sheqerin, vajin dhe qumështin, pastaj shto miellin dhe pluhurin pjekës.",
+      "Përfshi butësisht copat e çokollatës ose boronicave dhe hidhe brumin në kallape muffins.",
+      "Piq në 180°C për rreth 18–22 minuta derisa të pjeken dhe të marrin ngjyrë të lehtë."
+    ]
+  },
+
+  "jogurt-me-fruta": {
+    titulli: "Jogurt me fruta",
+    foto: "img/granolabowls.jpg",
+    perberesit: [
+      "200g jogurt grek ose jogurt të trashë natyral",
+      "Fruta të freskëta (boronica, mjedra, dredhëza, banane)",
+      "3–4 lugë granola ose tërshërë dhe pak mjaltë"
+    ],
+    hapat: [
+      "Hidh jogurtin në një tas ose kupë.",
+      "Shto sipër frutat e freskëta, granolën dhe spërkate me pak mjaltë.",
+      "Shërbeje menjëherë që granola të ruajë krokancën."
+    ]
+},
 };
