@@ -326,110 +326,111 @@ const recetat = {
         ]
     },
     "pancakes": {
-    titulli: "Pancakes",
-    foto: "img/pancakes.jpg",
-    perberesit: [
-      "1 vezë",
-      "150ml qumësht",
-      "120g miell + 1 lugë çaji pluhur pjekës",
-      "1 lugë gjelle sheqer, pak kripë dhe 1 lugë vaj ose gjalpë të shkrirë"
-    ],
-    hapat: [
-      "Rrah vezën me sheqerin dhe shto qumështin dhe vajin/gjalpin e shkrirë.",
-      "Shto miellin, pluhurin pjekës dhe kripën dhe përziej derisa të formohet brumë i lëmuar.",
-      "Piq lugë nga brumi në tigan të ngrohur me pak yndyrë për 1–2 minuta nga secila anë dhe shërbeji me mjaltë, fruta ose shurup."
-    ]
-  },
+        titulli: "Pancakes",
+        foto: "img/pancakes.jpg",
+        perberesit: [
+            "1 vezë",
+            "150ml qumësht",
+            "120g miell + 1 lugë çaji pluhur pjekës",
+            "1 lugë gjelle sheqer, pak kripë dhe 1 lugë vaj ose gjalpë të shkrirë"
+        ],
+        hapat: [
+            "Rrah vezën me sheqerin dhe shto qumështin dhe vajin/gjalpin e shkrirë.",
+            "Shto miellin, pluhurin pjekës dhe kripën dhe përziej derisa të formohet brumë i lëmuar.",
+            "Piq lugë nga brumi në tigan të ngrohur me pak yndyrë për 1–2 minuta nga secila anë dhe shërbeji me mjaltë, fruta ose shurup."
+        ]
+    },
 
-  "omlete-me-perime": {
-    titulli: "Omletë me perime",
-    foto: "img/omlet.jpg",
-    perberesit: [
-      "2–3 vezë",
-      "Spec të kuq, domate të vogël, pak qepë të njomë ose spinaq",
-      "1 lugë vaj ulliri ose gjalpë, kripë dhe piper të zi"
-    ],
-    hapat: [
-      "Prit perimet në copa të vogla dhe kaurdisi lehtë në tigan me vaj ose gjalpë për 2–3 minuta.",
-      "Rrah vezët me pak kripë dhe piper dhe hidhi mbi perimet në tigan.",
-      "Mbuloje me kapak ose lëre në zjarr të ulët derisa të mpikset plotësisht dhe shërbeje të ngrohtë."
-    ]
-  },
+    "omlete-me-perime": {
+        titulli: "Omletë me perime",
+        foto: "img/omlet.jpg",
+        perberesit: [
+            "2–3 vezë",
+            "Spec të kuq, domate të vogël, pak qepë të njomë ose spinaq",
+            "1 lugë vaj ulliri ose gjalpë, kripë dhe piper të zi"
+        ],
+        hapat: [
+            "Prit perimet në copa të vogla dhe kaurdisi lehtë në tigan me vaj ose gjalpë për 2–3 minuta.",
+            "Rrah vezët me pak kripë dhe piper dhe hidhi mbi perimet në tigan.",
+            "Mbuloje me kapak ose lëre në zjarr të ulët derisa të mpikset plotësisht dhe shërbeje të ngrohtë."
+        ]
+    },
 
-  "tost-me-avokado": {
-    titulli: "Tost me avokado",
-    foto: "img/tost.jpg",
-    perberesit: [
-      "2 feta bukë tosti ose bukë integrale",
-      "1 avokado e pjekur",
-      "Pak lëng limoni, kripë, piper dhe 1 vezë (opsionale)"
-    ],
-    hapat: [
-      "Thek bukën në toster ose tigan derisa të marrë ngjyrë të artë.",
-      "Shtyp avokadon me pirun dhe përzieje me pak lëng limoni, kripë dhe piper.",
-      "Lyej fetat e bukës me avokadon (dhe shto vezë sipër nëse do) dhe shërbeje menjëherë."
-    ]
-  },
+    "tost-me-avokado": {
+        titulli: "Tost me avokado",
+        foto: "img/tost.jpg",
+        perberesit: [
+            "2 feta bukë tosti ose bukë integrale",
+            "1 avokado e pjekur",
+            "Pak lëng limoni, kripë, piper dhe 1 vezë (opsionale)"
+        ],
+        hapat: [
+            "Thek bukën në toster ose tigan derisa të marrë ngjyrë të artë.",
+            "Shtyp avokadon me pirun dhe përzieje me pak lëng limoni, kripë dhe piper.",
+            "Lyej fetat e bukës me avokadon (dhe shto vezë sipër nëse do) dhe shërbeje menjëherë."
+        ]
+    },
 
-  "kroasan": {
-    titulli: "Kroasan",
-    foto: "img/kroasan.jpg",
-    perberesit: [
-      "Brumë i gatshëm për kroasan ose brumë sfoliat",
-      "1 e verdhë veze + 1 lugë qumësht për lyerje",
-      "Mbushje sipas dëshirës (çokollatë, reçel ose djathë)"
-    ],
-    hapat: [
-      "Prit brumin në trekëndësha, vendos pak mbushje në bazë nëse do dhe mbështilli nga baza drejt majës.",
-      "Vendosi në tavë me letër pjekjeje, lyeji sipër me përzierjen e vezës me qumësht dhe lëri të pushojnë pak.",
-      "Piq në 190°C për rreth 15–20 minuta derisa të fryhen dhe të marrin ngjyrë të artë."
-    ]
-  },
+    "kroasan": {
+        titulli: "Kroasan",
+        foto: "img/kroasan.jpg",
+        perberesit: [
+            "Brumë i gatshëm për kroasan ose brumë sfoliat",
+            "1 e verdhë veze + 1 lugë qumësht për lyerje",
+            "Mbushje sipas dëshirës (çokollatë, reçel ose djathë)"
+        ],
+        hapat: [
+            "Prit brumin në trekëndësha, vendos pak mbushje në bazë nëse do dhe mbështilli nga baza drejt majës.",
+            "Vendosi në tavë me letër pjekjeje, lyeji sipër me përzierjen e vezës me qumësht dhe lëri të pushojnë pak.",
+            "Piq në 190°C për rreth 15–20 minuta derisa të fryhen dhe të marrin ngjyrë të artë."
+        ]
+    },
 
-  "sanduic": {
-    titulli: "Sanduiç",
-    foto: "img/sandwich.jpg",
-    perberesit: [
-      "2 feta bukë (tosti, ciabatta ose bukë shtëpie)",
-      "Feta djathi, domate, kastravec, gjethe sallate jeshile",
-      "Pak gjalpë, djathë kremoz ose salcë sipas dëshirës"
-    ],
-    hapat: [
-      "Lyej fetat e bukës me pak gjalpë, djathë kremoz ose salcën tënde të preferuar.",
-      "Radhit djathin dhe perimet e freskëta të prera hollë mes dy fetave të bukës.",
-      "Mbylle sanduiçin, prite në mes nëse do dhe shërbeje menjëherë."
-    ]
-  },
+    "sanduic": {
+        titulli: "Sanduiç",
+        foto: "img/sandwich.jpg",
+        perberesit: [
+            "2 feta bukë (tosti, ciabatta ose bukë shtëpie)",
+            "Feta djathi, domate, kastravec, gjethe sallate jeshile",
+            "Pak gjalpë, djathë kremoz ose salcë sipas dëshirës"
+        ],
+        hapat: [
+            "Lyej fetat e bukës me pak gjalpë, djathë kremoz ose salcën tënde të preferuar.",
+            "Radhit djathin dhe perimet e freskëta të prera hollë mes dy fetave të bukës.",
+            "Mbylle sanduiçin, prite në mes nëse do dhe shërbeje menjëherë."
+        ]
+    },
 
-  "smoothie": {
-    titulli: "Smoothie",
-    foto: "img/smoothie.jpg",
-    perberesit: [
-      "1 banane ose 150g manaferra/luleshtrydhe",
-      "150ml qumësht, jogurt ose pije bimore",
-      "1 lugë çaji mjaltë ose pak tërshërë (opsionale)"
-    ],
-    hapat: [
-      "Vendos frutat e pastruara, qumështin ose jogurtin dhe mjaltin në blender.",
-      "Përzieji në shpejtësi të lartë për rreth 30–45 sekonda derisa të bëhet kremoz.",
-      "Hidhe në gotë dhe shërbeje të ftohtë menjëherë."
-    ]
-  },
+    "smoothie": {
+        titulli: "Smoothie",
+        foto: "img/smoothie.jpg",
+        perberesit: [
+            "1 banane ose 150g manaferra/luleshtrydhe",
+            "150ml qumësht, jogurt ose pije bimore",
+            "1 lugë çaji mjaltë ose pak tërshërë (opsionale)"
+        ],
+        hapat: [
+            "Vendos frutat e pastruara, qumështin ose jogurtin dhe mjaltin në blender.",
+            "Përzieji në shpejtësi të lartë për rreth 30–45 sekonda derisa të bëhet kremoz.",
+            "Hidhe në gotë dhe shërbeje të ftohtë menjëherë."
+        ]
+    },
 
-  "muffins": {
-    titulli: "Muffins",
-    foto: "img/muffins.jpg",
-    perberesit: [
-      "1 vezë, 100g sheqer, 80ml vaj ose gjalpë të shkrirë, 120ml qumësht",
-      "180g miell + 1 lugë çaji pluhur pjekës",
-      "Copa çokollate, boronica ose pak vanilje"
-    ],
-    hapat: [
-      "Përziej vezën me sheqerin, vajin dhe qumështin, pastaj shto miellin dhe pluhurin pjekës.",
-      "Përfshi butësisht copat e çokollatës ose boronicave dhe hidhe brumin në kallape muffins.",
-      "Piq në 180°C për rreth 18–22 minuta derisa të pjeken dhe të marrin ngjyrë të lehtë."
-    ]
-  },
+    "muffins": {
+        titulli: "Muffins",
+        foto: "img/muffins.jpg",
+        perberesit: [
+            "1 vezë, 100g sheqer, 80ml vaj ose gjalpë të shkrirë, 120ml qumësht",
+            "180g miell + 1 lugë çaji pluhur pjekës",
+            "Copa çokollate, boronica ose pak vanilje"
+        ],
+        hapat: [
+            "Përziej vezën me sheqerin, vajin dhe qumështin, pastaj shto miellin dhe pluhurin pjekës.",
+            "Përfshi butësisht copat e çokollatës ose boronicave dhe hidhe brumin në kallape muffins.",
+            "Piq në 180°C për rreth 18–22 minuta derisa të pjeken dhe të marrin ngjyrë të lehtë."
+        ]
+    },
+
 
   "jogurt-me-fruta": {
     titulli: "Jogurt me fruta",
@@ -565,4 +566,141 @@ const recetat = {
       "Lëre të pushojë 3–5 minuta para prerjes dhe shërbeje të ngrohtë."
     ]
   },
+
+    "jogurt-me-fruta": {
+        titulli: "Jogurt me fruta",
+        foto: "img/granolabowls.jpg",
+        perberesit: [
+            "200g jogurt grek ose jogurt të trashë natyral",
+            "Fruta të freskëta (boronica, mjedra, dredhëza, banane)",
+            "3–4 lugë granola ose tërshërë dhe pak mjaltë"
+        ],
+        hapat: [
+            "Hidh jogurtin në një tas ose kupë.",
+            "Shto sipër frutat e freskëta, granolën dhe spërkate me pak mjaltë.",
+            "Shërbeje menjëherë që granola të ruajë krokancën."
+        ]
+    },
+    "sallate-greke": {
+        titulli: "Sallatë greke",
+        foto: "img/greeksalad.jpg",
+        perberesit: [
+            "2–3 domate, 1 kastravec, 1 spec jeshil, ½ qepë e kuqe",
+            "120g djathë feta dhe ullinj të zinj",
+            "3 lugë vaj ulliri, rigon, pak kripë dhe lëng limoni ose uthull"
+        ],
+        hapat: [
+            "Prit domatet, kastravecin, specin dhe qepën në copa të mesme dhe vendosi në një tas.",
+            "Shto ullinjtë dhe djathin feta të prerë në kubikë ose fetë sipër.",
+            "Spërkate me vaj ulliri, rigon dhe pak kripë, përzieje lehtë dhe shërbeje."
+        ]
+    },
+
+    "bruschetta-me-domate": {
+        titulli: "Bruschetta me domate",
+        foto: "img/bruschetta.jpg",
+        perberesit: [
+            "6–8 feta bukë baguette ose bukë fshati",
+            "3 domate të pjekura të prera imët",
+            "1 thelpi hudhër, 2 lugë vaj ulliri, borzilok i freskët, kripë dhe piper"
+        ],
+        hapat: [
+            "Thek fetat e bukës në furrë ose tigan derisa të bëhen krokante.",
+            "Përziej domatet e grira me vaj ulliri, borzilok, hudhër të grirë imët, kripë dhe piper.",
+            "Vendos përzierjen e domateve mbi fetat e ngrohta të bukës dhe shërbeji menjëherë."
+        ]
+    },
+
+    "pasta-me-pule-dhe-sos": {
+        titulli: "Pasta me pulë dhe sos",
+        foto: "img/spicy-chicken-pasta.jpg",
+        perberesit: [
+            "250g pasta (penne ose tagliatelle)",
+            "250g fileto pule e prerë në kubikë",
+            "200ml krem gatimi, 2 lugë salcë domatesh ose spec djegës",
+            "2 lugë vaj ulliri, hudhër, kripë, piper dhe djathë parmixhan"
+        ],
+        hapat: [
+            "Ziej pastat në ujë të valuar me kripë sipas kohës në paketim dhe kulloji.",
+            "Skuq copat e pulës me vaj ulliri, hudhër dhe erëza derisa të piqen dhe të marrin ngjyrë.",
+            "Shto kremin e gatimit dhe pak salcë, lëre të lidhet 3–4 minuta, përzieje me pastat dhe shërbeje me djathë sipër."
+        ]
+    },
+
+    "tortilla-me-pule": {
+        titulli: "Tortilla me pulë",
+        foto: "img/Chicken tortilla.jpg",
+        perberesit: [
+            "4 tortilla të mëdha",
+            "250g fileto pule në rripa",
+            "Sallatë jeshile, domate, spec, misër dhe salcë jogurti ose majonezë",
+            "1 lugë vaj, kripë, piper dhe erëza pule"
+        ],
+        hapat: [
+            "Skuq rripat e pulës me vaj dhe erëza derisa të piqen mirë.",
+            "Ngroh tortillat shpejt në tigan të thatë.",
+            "Vendos pulën, perimet e prera dhe salcën në mes të tortillës, mbështille dhe shërbeje."
+        ]
+    },
+
+    "patate-ne-furre": {
+        titulli: "Patate në furrë",
+        foto: "img/patate.jpg",
+        perberesit: [
+            "600g patate të pastruara dhe të prera në feta ose kubikë",
+            "3 lugë vaj ulliri",
+            "Kripë, piper i zi, rigon, rozmarinë dhe pak hudhër pluhur"
+        ],
+        hapat: [
+            "Thaj patatet e prera dhe përzieji në një tas me vaj ulliri dhe të gjitha erëzat.",
+            "Shtriji në një shtresë në tavë me letër pjekjeje.",
+            "Piq në 200°C për 35–40 minuta duke i përzier në mes të pjekjes derisa të skuqen bukur."
+        ]
+    },
+
+    "mini-hamburgere": {
+        titulli: "Mini hamburgerë",
+        foto: "img/mini hamburger.jpg",
+        perberesit: [
+            "6 mini bukë hamburgeri",
+            "300g mish të grirë viçi, kripë, piper dhe pak qepë të grirë imët",
+            "Feta djathi cheddar, sallatë jeshile, domate dhe salcë burgeri"
+        ],
+        hapat: [
+            "Përziej mishin me kripë, piper dhe qepën dhe formo 6 qofte të vogla të sheshta.",
+            "Piqi qoftet në tigan të nxehtë për 3–4 minuta nga secila anë, duke vënë djathin sipër në minutën e fundit.",
+            "Mbush mini bukët e ngrohura me sallatë, qoften me djathë, domate dhe salcë."
+        ]
+    },
+
+    "sallate-me-pule": {
+        titulli: "Sallatë me pulë",
+        foto: "img/salad.jpg",
+        perberesit: [
+            "200g fileto pule e pjekur ose e skuqur në tigan",
+            "Sallatë jeshile, domate qershi, kastravec, misër dhe avokado (opsionale)",
+            "2 lugë vaj ulliri, lëng limoni, kripë dhe piper"
+        ],
+        hapat: [
+            "Piq fileton e pulës me pak vaj, kripë dhe piper dhe prite në rripa.",
+            "Vendos në tas perimet e freskëta të prera dhe shto rripat e pulës sipër.",
+            "Spërkate me vaj ulliri, lëng limoni, kripë dhe piper dhe shërbeje."
+        ]
+    },
+
+    "nachos-me-djathe": {
+        titulli: "Nachos me djathë",
+        foto: "img/nachos.jpg",
+        perberesit: [
+            "1 pako tortilla chips (nachos)",
+            "150g djathë cheddar ose kaçkavall i grirë",
+            "Domate të prera në kubikë, qepë e njomë, spec jalapeno dhe salcë salsa ose krem kosi"
+        ],
+        hapat: [
+            "Shtro nachos-at në një tavë dhe spërkati bollshëm me djathin e grirë.",
+            "Fut në furrë të ngrohur në 190°C për 6–8 minuta derisa djathi të shkrijë.",
+            "Shto sipër domatet e freskëta, qepën e njomë dhe salcën dhe shërbeji menjëherë."
+        ]
+    },
+
 };
