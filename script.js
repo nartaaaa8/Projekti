@@ -445,4 +445,124 @@ const recetat = {
       "Shërbeje menjëherë që granola të ruajë krokancën."
     ]
 },
+"pite-me-spinaq": {
+    titulli: "Pite me spinaq",
+    foto: "img/pite.jpg",
+    perberesit: [
+      "1 pako petë piteje",
+      "300g spinaq të pastruar dhe të grirë",
+      "150g djathë të bardhë ose gjizë + 1 vezë",
+      "4 lugë vaj ose gjalpë të shkrirë dhe pak kripë"
+    ],
+    hapat: [
+      "Përziej spinaqin me djathin/gjizën, vezën dhe pak kripë në një enë.",
+      "Vendos petët me pak vaj ose gjalpë, shto mbushjen me spinaq dhe mbështilli në tavë.",
+      "Piq në 180°C për rreth 30–35 minuta derisa të marrin ngjyrë të artë."
+    ]
+  },
+
+  "fileto-pule-me-oriz": {
+    titulli: "Fileto pule me oriz",
+    foto: "img/images.jpg",
+    perberesit: [
+      "300g fileto pule",
+      "200g oriz",
+      "2 lugë vaj ulliri, kripë, piper, hudhër pluhur ose erëza pule",
+      "500ml ujë ose lëng pule"
+    ],
+    hapat: [
+      "Prit fileton e pulës në copa ose rripa, erëzoje dhe skuqe në tigan me vaj derisa të piqet dhe të marrë ngjyrë.",
+      "Shpëlaj orizin, kaurdisi lehtë dhe ziej me ujin ose lëngun e pulës derisa të thithë lëngun dhe të zbutet.",
+      "Shërbeje orizin në pjatë me fileton e pulës sipër."
+    ]
+  },
+
+  "sushi-roll": {
+    titulli: "Sushi roll",
+    foto: "img/sushi.jpg",
+    perberesit: [
+      "200g oriz për sushi + 2 lugë uthull orizi",
+      "Fletë nori",
+      "Kastravec, avokado, karotë ose mbushje tjetër sipas dëshirës"
+    ],
+    hapat: [
+      "Ziej orizin, përzieje me uthullën e orizit dhe lëre të ftohet pak.",
+      "Shtro orizin mbi fletën nori, vendos rripat e perimeve/mbushjes dhe mbështille në rrotull.",
+      "Prite rrotullën në copa të barabarta me thikë të mprehtë dhe shërbeje."
+    ]
+  },
+
+  "peshk-me-patate-ne-furre": {
+    titulli: "Peshk me patate ne furre",
+    foto: "img/peshk.jpg",
+    perberesit: [
+      "2–3 fileto ose copa peshku",
+      "3–4 patate të prera në feta ose kubikë",
+      "3 lugë vaj ulliri, lëng limoni, hudhër, kripë, piper dhe rigon/rozmarinë"
+    ],
+    hapat: [
+      "Vendos patatet me vaj, kripë dhe erëza në tavë dhe piqi në 190°C për rreth 15 minuta që të nisin të zbuten.",
+      "Shto peshkun mbi ose pranë patateve, lyeje me vaj, limon dhe hudhër.",
+      "Vazhdo pjekjen edhe për 18–20 minuta derisa peshku dhe patatet të jenë pjekur plotësisht."
+    ]
+  },
+
+  "tave-me-perime-dreke": {
+    titulli: "Tavë me perime",
+    foto: "img/tave me perime.jpg",
+    perberesit: [
+      "Patate, speca, kunguj të njomë, karota, qepë ose brokoli",
+      "3 lugë vaj ulliri, kripë, piper, hudhër dhe erëza sipas dëshirës"
+    ],
+    hapat: [
+      "Pastro dhe prit perimet në copa të ngjashme që të piqen njëkohësisht.",
+      "Përzieji në tavë me vaj ulliri, kripë, piper dhe erëza.",
+      "Piq në 190°C për 30–35 minuta derisa të zbuten dhe të skuqen lehtë."
+    ]
+  },
+
+  "taco-pule": {
+    titulli: "Taco pule",
+    foto: "img/taco pule.jpg",
+    perberesit: [
+      "4–6 tortilla të vogla (tacos)",
+      "250g mish pule të grirë ose copa të vogla pule",
+      "Spec, qepë, domate, sallatë jeshile, djathë të grirë dhe salcë sipas dëshirës"
+    ],
+    hapat: [
+      "Fërgo pulën me qepën, specin dhe erëzat derisa të piqet plotësisht.",
+      "Ngroh tortillat shpejt në tigan.",
+      "Mbush secilën tortillë me pulë, perime të freskëta, djathë dhe salcë dhe shërbeji menjëherë."
+    ]
+  },
+
+  "mantia": {
+    titulli: "Mantia",
+    foto: "img/mantia.jpg",
+    perberesit: [
+      "Brumë i hollë ose petë të prera në katrorë",
+      "250g mish të bluar, 1 qepë të grirë imët, kripë dhe piper",
+      "Kos ose salcë kosi me hudhër dhe pak gjalpë/vaj për lyerje"
+    ],
+    hapat: [
+      "Përziej mishin e bluar me qepën e grirë, kripë dhe piper.",
+      "Vendos nga pak mbushje në secilin katror brumi/pete, mbylli dhe radhiti në tavë të lyer me yndyrë.",
+      "Piq në 190°C për rreth 25–30 minuta derisa të skuqen dhe shërbeji me kos."
+    ]
+  },
+
+  "mish-vici": {
+    titulli: "Mish vici",
+    foto: "img/beef.jpg",
+    perberesit: [
+      "350–400g mish vici (biftek ose copa për tigan/furrë)",
+      "2 lugë vaj ulliri ose gjalpë, 1–2 thelpinj hudhër, rozmarinë ose trumzë",
+      "Kripë dhe piper të zi"
+    ],
+    hapat: [
+      "Erëzo mishin e viçit me kripë dhe piper nga të dyja anët.",
+      "Skuqe në tigan të nxehtë me vaj/gjalpë, hudhër dhe rozmarinë derisa të marrë kore të bukur dhe të piqet sipas dëshirës.",
+      "Lëre të pushojë 3–5 minuta para prerjes dhe shërbeje të ngrohtë."
+    ]
+  },
 };
