@@ -1,0 +1,321 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(180deg, #fff9f0 0%, #f8ebd8 100%);
+    color: #2c1d12;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 2px 10px rgba(44, 29, 18, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo h1 {
+    font-size: 1.5rem;
+    color: #b45309;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2c1d12;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: 0.2s ease;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #f59e0b;
+    color: #ffffff;
+}
+
+.header-mengjesi,
+.header-dreka,
+.header-darke {
+    background: linear-gradient(135deg, #9a3412, #d97706);
+    color: #ffffff;
+    padding: 35px 25px;
+    text-align: center;
+    display: block;
+}
+
+.kthehu-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #fef3c7;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.kthehu-link:hover {
+    text-decoration: underline;
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    height: 440px;
+    overflow: hidden;
+    background-color: #1f140c;
+}
+
+.slide {
+    display: none;
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.72);
+}
+
+.slide-text {
+    position: absolute;
+    left: 6%;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 250, 242, 0.92);
+    padding: 24px 28px;
+    border-radius: 14px;
+    max-width: 440px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.slide-text h2 {
+    font-size: 1.8rem;
+    color: #7c2d12;
+    margin-bottom: 8px;
+}
+
+.slide-text p {
+    color: #442c1b;
+    margin-bottom: 16px;
+}
+
+.prev,
+.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(44, 29, 18, 0.65);
+    color: #ffffff;
+    border: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    font-size: 1.6rem;
+    cursor: pointer;
+    z-index: 10;
+    transition: 0.2s ease;
+}
+
+.prev:hover,
+.next:hover {
+    background-color: #d97706;
+}
+
+.prev {
+    left: 18px;
+}
+
+.next {
+    right: 18px;
+}
+
+section {
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+section h2,
+.titulli-kategorive {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #7c2d12;
+    margin-bottom: 24px;
+}
+
+.kategori-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.kategori {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 14px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 4px 14px rgba(44, 29, 18, 0.07);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kategori:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(44, 29, 18, 0.12);
+}
+
+.kategori h3 {
+    color: #b45309;
+    margin-bottom: 8px;
+}
+
+.receta-container,
+.grid-recetash,
+.keshilla-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.grid-recetash {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.receta,
+.kartela-ushqimit,
+.keshille {
+    background-color: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    padding-bottom: 18px;
+    box-shadow: 0 4px 14px rgba(44, 29, 18, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease;
+}
+
+.receta:hover,
+.kartela-ushqimit:hover,
+.keshille:hover {
+    transform: translateY(-4px);
+}
+
+.receta img,
+.kartela-ushqimit img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.receta h3,
+.kartela-ushqimit h3,
+.keshille h3 {
+    padding: 14px 16px 6px;
+    color: #2c1d12;
+    font-size: 1.15rem;
+}
+
+.receta p,
+.kartela-ushqimit p,
+.keshille p {
+    padding: 0 16px 12px;
+    color: #5c402c;
+    font-size: 0.95rem;
+}
+
+.btn,
+.btn-lexo {
+    display: inline-block;
+    margin: 6px 16px 0;
+    padding: 10px 16px;
+    background-color: #d97706;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+.btn:hover,
+.btn-lexo:hover {
+    background-color: #b45309;
+}
+
+.receta-detaje {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(44, 29, 18, 0.08);
+}
+
+.receta-detaje h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #9a3412;
+}
+
+.receta-detaje ul,
+.receta-detaje ol {
+    padding-left: 22px;
+}
+
+.receta-detaje li {
+    margin-bottom: 8px;
+}
+
+footer {
+    background-color: #3b2314;
+    color: #fff7ed;
+    text-align: center;
+    padding: 24px 16px;
+    margin-top: 50px;
+}
+
+footer p+p {
+    margin-top: 6px;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 15px 20px;
+    }
+
+    .slider {
+        height: 360px;
+    }
+
+    .slide-text {
+        max-width: 88%;
+        padding: 18px;
+    }
+}

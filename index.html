@@ -5,20 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Receta Gatimi</title>
-
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
 </head>
-<script src="script.js"></script>
-</body>
 
 <body>
-
 
     <header>
         <div class="logo">
             <h1>🍳 Receta Gatimi</h1>
         </div>
-
 
         <nav>
             <ul>
@@ -32,14 +27,12 @@
         </nav>
     </header>
 
-
     <main>
-
 
         <section class="slider">
 
             <div class="slide active">
-                <img src="img/pasta.jpg" alt="Pasta">
+                <img src="img/cooking.jpg" alt="Përgatitje gatimi">
                 <div class="slide-text">
                     <h2>Gatuaj me dashuri!</h2>
                     <p>Zbulo receta të shijshme për çdo ditë.</p>
@@ -57,19 +50,18 @@
             </div>
 
             <div class="slide">
-                <img src="img/IMG_7294.jpg" alt="Embelsire">
+                <img src="img/trileqe.jpg" alt="Trileçe me karamel">
                 <div class="slide-text">
-                    <h2>Ëmbëlsi në çdo kafshatë!</h2>
-                    <p>Gjej ëmbëlsirën tënde të preferuar.</p>
-                    <a href="kategorite.html" class="btn">Shiko kategoritë</a>
+                    <h2>Ëmbëlsira që të ëmbëlsojnë ditën</h2>
+                    <p>Nga tiramisu e trileçe te kupat me manaferra.</p>
+                    <a href="embelsira.html" class="btn">Shiko ëmbëlsirat</a>
                 </div>
             </div>
 
-            <button class="prev" onclick="ndryshoSlide(-1)">&#10094;</button>
-            <button class="next" onclick="ndryshoSlide(1)">&#10095;</button>
+            <button type="button" class="prev" onclick="ndryshoSlide(-1)">‹</button>
+            <button type="button" class="next" onclick="ndryshoSlide(1)">›</button>
 
         </section>
-
 
         <section class="kategorite">
 
@@ -81,22 +73,23 @@
                         <h3>☕ Mëngjesi</h3>
                         <p>Ide për një fillim të mirë të ditës.</p>
                     </article>
-                    < <a href="dreka.html" style="text-decoration: none; color: inherit;">
-                        <article class="kategori">
-                            <h3>🍲 Dreka</h3>
-                            <p>Ushqime të shijshme për drekë.</p>
-                        </article>
+                </a>
+
+                <a href="dreka.html" style="text-decoration: none; color: inherit;">
+                    <article class="kategori">
+                        <h3>🍲 Dreka</h3>
+                        <p>Ushqime të shijshme për drekë.</p>
+                    </article>
                 </a>
 
                 <a href="darka.html" style="text-decoration: none; color: inherit;">
-
                     <article class="kategori">
                         <h3>🍝 Darka</h3>
                         <p>Receta të lehta për mbrëmje.</p>
                     </article>
                 </a>
-                <a href="embelsira.html" style="text-decoration: none; color: inherit;">
 
+                <a href="embelsira.html" style="text-decoration: none; color: inherit;">
                     <article class="kategori">
                         <h3>🧁 Ëmbëlsira</h3>
                         <p>Ëmbëlsira për çdo shije.</p>
@@ -105,6 +98,7 @@
             </div>
 
         </section>
+
         <section class="recetat">
 
             <h2>Recetat më të kërkuara</h2>
@@ -136,7 +130,6 @@
 
         </section>
 
-
         <section class="keshilla">
 
             <h2>💡 Këshilla për gatim</h2>
@@ -164,8 +157,12 @@
 
     </main>
 
-    <script src="js/script.js"></script>
+    <footer>
+        <p>© 2026 Receta Gatimi | Të gjitha të drejtat e rezervuara.</p>
+        <p>Gatuaj me dashuri, shijo çdo kafshatë! ❤️</p>
+    </footer>
 
+    <script src="script.js"></script>
 </body>
 
 </html>
