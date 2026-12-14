@@ -1,63 +1,109 @@
 * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #fff7ed;
-    color: #482819;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(180deg, #fff9f0 0%, #f8ebd8 100%);
+    color: #2c1d12;
+    line-height: 1.6;
 }
 
-
+/* Header & Navigimi */
 header {
-    background-color: #fffaf3;
-    padding: 20px 5%;
+    background-color: #ffffff;
+    padding: 15px 40px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 2px 10px rgba(44, 29, 18, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .logo h1 {
-    color: #713b20;
-    font-size: 28px;
+    font-size: 1.5rem;
+    color: #b45309;
 }
-
 
 nav ul {
-    display: flex;
     list-style: none;
-    gap: 25px;
+    display: flex;
     flex-wrap: wrap;
+    gap: 20px;
 }
 
-nav ul li a {
+nav a {
     text-decoration: none;
-    color: #482819;
-    font-weight: bold;
-    transition: 0.3s;
+    color: #2c1d12;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: 0.2s ease;
 }
 
-nav ul li a:hover,
-nav ul li a.active {
-    color: #ed7b16;
+nav a:hover,
+nav a.active {
+    background-color: #f59e0b;
+    color: #ffffff;
 }
 
-/* SLIDER */
+/* Headers të kategorive */
+.header-mengjesi {
+    background: linear-gradient(135deg, #b45309, #f59e0b);
+    color: #ffffff;
+    padding: 35px 25px;
+    text-align: center;
+    display: block;
+}
+
+.header-dreka {
+    background: linear-gradient(135deg, #9a3412, #ea580c);
+    color: #ffffff;
+    padding: 35px 25px;
+    text-align: center;
+    display: block;
+}
+
+.header-darke {
+    background: linear-gradient(135deg, #451a03, #9a3412);
+    color: #ffffff;
+    padding: 35px 25px;
+    text-align: center;
+    display: block;
+}
+
+.kthehu-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #fef3c7;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.kthehu-link:hover {
+    text-decoration: underline;
+}
+
+/* Slider */
 .slider {
     position: relative;
     width: 100%;
-    height: 430px;
+    height: 440px;
     overflow: hidden;
+    background-color: #1f140c;
 }
 
 .slide {
     display: none;
+    position: relative;
     width: 100%;
     height: 100%;
-    position: relative;
 }
 
 .slide.active {
@@ -68,521 +114,330 @@ nav ul li a.active {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    display: block;
+    filter: brightness(0.72);
 }
 
 .slide-text {
     position: absolute;
+    left: 6%;
     top: 50%;
-    left: 8%;
     transform: translateY(-50%);
-    background-color: rgba(255, 247, 237, 0.88);
-    padding: 30px;
-    border-radius: 15px;
-    max-width: 450px;
+    background-color: rgba(255, 250, 242, 0.92);
+    padding: 24px 28px;
+    border-radius: 14px;
+    max-width: 440px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
 }
 
 .slide-text h2 {
-    font-size: 35px;
-    margin-bottom: 15px;
+    font-size: 1.8rem;
+    color: #7c2d12;
+    margin-bottom: 8px;
 }
 
 .slide-text p {
-    font-size: 17px;
-    margin-bottom: 20px;
+    color: #442c1b;
+    margin-bottom: 16px;
 }
-
-.btn {
-    display: inline-block;
-    background-color: #ed7b16;
-    color: white;
-    padding: 12px 22px;
-    text-decoration: none;
-    border-radius: 25px;
-    font-weight: bold;
-}
-
-.btn:hover {
-    background-color: #b95a0c;
-}
-
 
 .prev,
 .next {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    background-color: #ed7b16;
-    color: white;
+    background-color: rgba(44, 29, 18, 0.65);
+    color: #ffffff;
     border: none;
-    padding: 13px;
-    cursor: pointer;
+    width: 44px;
+    height: 44px;
     border-radius: 50%;
+    font-size: 1.6rem;
+    cursor: pointer;
+    z-index: 10;
+    transition: 0.2s ease;
+}
+
+.prev:hover,
+.next:hover {
+    background-color: #d97706;
 }
 
 .prev {
-    left: 15px;
+    left: 18px;
 }
 
 .next {
-    right: 15px;
+    right: 18px;
 }
 
+/* Seksionet kryesore */
+section {
+    max-width: 1200px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
 
-.kategorite,
-.recetat {
-    padding: 45px 5%;
+section h2,
+.titulli-kategorive {
     text-align: center;
+    font-size: 1.8rem;
+    color: #7c2d12;
+    margin-bottom: 24px;
 }
 
-.kategorite h2,
-.recetat h2 {
-    font-size: 30px;
-    margin-bottom: 30px;
+section>p {
+    text-align: center;
+    color: #5c402c;
+    margin-bottom: 28px;
 }
 
+/* Kategoritë & Rreth Nesh */
 .kategori-container {
-    display: flex;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 20px;
-    flex-wrap: wrap;
+}
+
+.kategorite>article.kategori {
+    margin-bottom: 20px;
 }
 
 .kategori {
     background-color: #ffffff;
-    padding: 30px 20px;
-    border-radius: 15px;
-    flex: 1;
-    min-width: 180px;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
-}
-
-.kategori h3 {
-    color: #c76b20;
-    margin-bottom: 12px;
-}
-
-
-.receta-container {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
-}
-
-.receta {
-    background-color: white;
-    width: 300px;
-    padding-bottom: 20px;
-    border-radius: 15px;
-    overflow: hidden;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
-}
-
-.receta img {
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
-}
-
-.receta h3 {
-    margin: 15px;
-}
-
-.receta p {
-    margin-bottom: 20px;
-}
-
-
-footer {
-    background-color: #482819;
-    color: white;
+    padding: 24px;
+    border-radius: 14px;
     text-align: center;
-    padding: 25px;
-    line-height: 1.8;
+    height: 100%;
+    box-shadow: 0 4px 14px rgba(44, 29, 18, 0.07);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-
-.login-form,
-.register-form {
-    max-width: 500px;
-    width: 100%;
-    margin: 30px auto;
+.kategorite>article.kategori {
+    height: auto;
     text-align: left;
-    padding: 35px;
-}
-
-.login-form h2,
-.register-form h2 {
-    text-align: center;
-    color: #713b20;
-    margin-bottom: 15px;
-}
-
-.login-form p,
-.register-form p {
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-form {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-form label {
-    font-weight: bold;
-}
-
-form input:not([type="checkbox"]):not([type="radio"]),
-form select {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #d8b99e;
-    border-radius: 8px;
-    font-size: 15px;
-}
-
-form input:focus,
-form select:focus {
-    outline: 2px solid #ed7b16;
-}
-
-form button {
-    cursor: pointer;
-    border: none;
-    font-size: 15px;
-}
-
-.form-checkbox,
-.radio-option {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin: 5px 0;
-}
-
-.form-checkbox label,
-.radio-option label {
-    font-weight: normal;
-}
-
-.form-checkbox input,
-.radio-option input {
-    accent-color: #ed7b16;
-    width: 16px;
-    height: 16px;
-}
-
-form .btn {
-    text-align: center;
-}
-
-
-
-@media (max-width: 768px) {
-
-    header {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    nav ul {
-        justify-content: center;
-        gap: 15px;
-    }
-
-    .slider {
-        height: 350px;
-    }
-
-    .slide-text {
-        left: 5%;
-        right: 5%;
-        max-width: none;
-        padding: 20px;
-    }
-
-    .slide-text h2 {
-        font-size: 25px;
-    }
-
-    .kategori-container,
-    .receta-container {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .receta {
-        width: 100%;
-        max-width: 350px;
-    }
-
-    .login-form,
-    .register-form {
-        padding: 20px;
-    }
-}
-
-@media (max-width: 480px) {
-
-    .logo h1 {
-        font-size: 23px;
-    }
-
-    nav ul {
-        gap: 12px;
-    }
-
-    nav ul li a {
-        font-size: 13px;
-    }
-
-    .slider {
-        height: 300px;
-    }
-
-    .slide-text h2 {
-        font-size: 21px;
-    }
-}
-
-
-
-.keshilla {
-    padding: 60px 8%;
-    background-color: #fff1df;
-    text-align: center;
-}
-
-.keshilla h2 {
-    font-size: 30px;
-    color: #713b20;
-    margin-bottom: 35px;
-    position: relative;
-}
-
-.keshilla h2::after {
-    content: "";
-    display: block;
-    width: 70px;
-    height: 4px;
-    background-color: #ed7b16;
-    margin: 12px auto 0;
-    border-radius: 10px;
-}
-
-.keshilla-container {
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    gap: 25px;
-    flex-wrap: wrap;
-}
-
-.keshille {
-    background-color: #fffaf3;
-    padding: 30px 25px;
-    flex: 1;
-    min-width: 220px;
-    max-width: 320px;
-    border-radius: 18px;
-    box-shadow: 0 5px 18px rgba(72, 40, 25, 0.10);
-    border-bottom: 4px solid #ed7b16;
-    transition: 0.3s ease;
-}
-
-.keshille:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 10px 25px rgba(72, 40, 25, 0.16);
-}
-
-.keshille h3 {
-    color: #a6531b;
-    font-size: 21px;
-    margin-bottom: 15px;
-}
-
-.keshille p {
-    color: #684a39;
-    font-size: 16px;
-    line-height: 1.7;
-}
-
-.kategorite {
-    padding: 65px 6%;
-    background: linear-gradient(180deg, #fff8ee 0%, #fff1df 100%);
-    text-align: center;
-    min-height: 500px;
-}
-
-.kategorite h2 {
-    color: #713b20;
-    font-size: 36px;
-    font-weight: 800;
-    margin-bottom: 12px;
-    letter-spacing: -1px;
-}
-
-.kategorite h2::before {
-    content: "GATUAJ DIÇKA TË VEÇANTË";
-    display: block;
-    color: #e98222;
-    font-size: 12px;
-    letter-spacing: 4px;
-    margin-bottom: 12px;
-}
-
-.kategorite h2::after {
-    content: "";
-    display: block;
-    width: 75px;
-    height: 4px;
-    background-color: #ed7b16;
-    border-radius: 10px;
-    margin: 17px auto 0;
-}
-
-.kategorite>p {
-    color: #80634e;
-    font-size: 17px;
-    margin: 18px 0 45px;
-}
-
-.kategori-container {
-    max-width: 1150px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
-}
-
-.kategori {
-    background: #fffdf9;
-    padding: 35px 25px;
-    min-height: 210px;
-    border-radius: 18px;
-    box-shadow: 0 5px 20px rgba(87, 52, 29, 0.09);
-    border: 1px solid #f3e4d2;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    transition: all 0.3s ease;
 }
 
 .kategori:hover {
-    transform: translateY(-9px);
-    box-shadow: 0 12px 28px rgba(87, 52, 29, 0.15);
-    border-color: #edb477;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(44, 29, 18, 0.12);
 }
 
 .kategori h3 {
-    color: #a6531b;
-    font-size: 23px;
-    margin-bottom: 15px;
+    color: #b45309;
+    margin-bottom: 8px;
 }
 
-.kategori p {
-    color: #684a39;
-    font-size: 16px;
-    line-height: 1.6;
-    margin-bottom: 22px;
+/* Login & Register forms */
+.login-form,
+.register-form {
+    max-width: 460px;
+    margin: 0 auto;
+    text-align: left;
+    height: auto;
 }
 
-.kategorite .kategori .btn {
-    display: inline-block;
-    background: #ed7b16;
-    color: white;
-    text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 30px;
-    font-weight: bold;
-    transition: 0.3s ease;
+.login-form h2,
+.login-form>p,
+.register-form h2,
+.register-form>p {
+    text-align: center;
 }
 
-.kategorite .kategori .btn:hover {
-    background: #713b20;
-    transform: scale(1.05);
+.login-form label,
+.register-form label {
+    display: block;
+    font-weight: 600;
+    margin-top: 14px;
+    margin-bottom: 6px;
+    color: #3b2314;
 }
 
-
-
-@media (max-width: 900px) {
-    .kategori-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
+.login-form input[type="text"],
+.login-form input[type="email"],
+.login-form input[type="password"],
+.register-form input[type="text"],
+.register-form input[type="email"],
+.register-form input[type="password"],
+.register-form select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #d6c3ad;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #ffffff;
+    color: #2c1d12;
 }
 
+.login-form input:focus,
+.register-form input:focus,
+.register-form select:focus {
+    outline: none;
+    border-color: #d97706;
+}
 
+.login-form .btn,
+.register-form .btn {
+    width: 100%;
+    margin: 14px 0 0;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
 
-@media (max-width: 550px) {
-    .kategorite {
-        padding: 45px 6%;
-    }
+.radio-option,
+.form-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
 
-    .kategorite h2 {
-        font-size: 27px;
-    }
+.radio-option label,
+.form-checkbox label {
+    margin: 0;
+    font-weight: 500;
+}
 
-    .kategori-container {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .kategori {
-        min-height: 190px;
-    }
+/* Kartelat e recetave */
+.receta-container,
+.grid-recetash,
+.keshilla-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
 }
 
 .grid-recetash {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
-    padding: 30px;
+    max-width: 1200px;
+    margin: 35px auto 60px;
+    padding: 0 20px;
 }
 
-.kartela-ushqimit {
-    background: #fff;
-    border-radius: 12px;
+.receta,
+.kartela-ushqimit,
+.keshille {
+    background-color: #ffffff;
+    border-radius: 14px;
     overflow: hidden;
-    padding: 15px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-}
-
-.kartela-ushqimit img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.header-dreka {
-    background-color: #fff8f0;
-    padding: 24px 40px;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    padding-bottom: 18px;
+    box-shadow: 0 4px 14px rgba(44, 29, 18, 0.08);
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    justify-content: space-between;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.kthehu-link {
+.receta:hover,
+.kartela-ushqimit:hover,
+.keshille:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(44, 29, 18, 0.14);
+}
+
+.receta img,
+.kartela-ushqimit img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.receta h3,
+.kartela-ushqimit h3,
+.keshille h3 {
+    padding: 14px 16px 6px;
+    color: #2c1d12;
+    font-size: 1.15rem;
+}
+
+.receta p,
+.kartela-ushqimit p,
+.keshille p {
+    padding: 0 16px 12px;
+    color: #5c402c;
+    font-size: 0.95rem;
+}
+
+/* Butonat */
+.btn,
+.btn-lexo {
     display: inline-block;
-    width: fit-content;
+    margin: 6px 16px 0;
+    padding: 10px 16px;
+    background-color: #d97706;
+    color: #ffffff;
     text-decoration: none;
-    color: #e67e22;
+    border-radius: 8px;
     font-weight: 600;
-    font-size: 15px;
-    transition: transform 0.2s ease, color 0.2s ease;
+    text-align: center;
+    transition: background-color 0.2s ease;
 }
 
-.kthehu-link:hover {
-    color: #cf6d17;
-    transform: translateX(-4px);
+.btn:hover,
+.btn-lexo:hover {
+    background-color: #b45309;
 }
 
-.header-dreka h1 {
-    margin: 0;
-    font-size: 32px;
-    color: #222;
+/* Faqja e detajeve të recetës */
+.receta-detaje {
+    max-width: 820px;
+    margin: 35px auto;
+    padding: 28px;
+    background-color: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(44, 29, 18, 0.08);
+}
+
+.receta-detaje .kthehu-link {
+    color: #b45309;
+}
+
+.receta-detaje h2 {
+    color: #7c2d12;
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+}
+
+.receta-detaje h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #9a3412;
+}
+
+.receta-detaje ul,
+.receta-detaje ol {
+    padding-left: 22px;
+}
+
+.receta-detaje li {
+    margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #3b2314;
+    color: #fff7ed;
+    text-align: center;
+    padding: 24px 16px;
+    margin-top: 50px;
+}
+
+footer p+p {
+    margin-top: 6px;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 15px 20px;
+    }
+
+    .slider {
+        height: 360px;
+    }
+
+    .slide-text {
+        max-width: 88%;
+        padding: 18px;
+    }
 }
